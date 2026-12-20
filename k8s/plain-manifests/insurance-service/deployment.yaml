@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: insurance-service
-          image: finovra-insurance-service:local-amd64-1.0.0
+          image: finovra-insurance-service:local-amd64
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
