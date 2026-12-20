@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: dashboard
-          image: finovra-dashboard-service:local-amd64
+          image: finovra-dashboard:local-amd64
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000
