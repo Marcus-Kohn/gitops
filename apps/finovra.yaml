@@ -15,6 +15,9 @@ spec:
     server: https://kubernetes.default.svc   # "This same cluster" — ArgoCD's own cluster
     namespace: finovra        # Namespace to deploy into
   syncPolicy:
-    automated: {}
+    automated: {
+      prune: true,          # Remove resources that are no longer tracked in Git
+      selfHeal: true        # Automatically apply changes if they drift from Git
+    }
     syncOptions:
       - CreateNamespace=true # Let ArgoCD create the namespace if it doesn't exist
